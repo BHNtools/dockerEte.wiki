@@ -5,7 +5,7 @@
 <body>
     <header>
         <section style="color:blue;float:left;padding-right:10px;">
-         <img src="./Docker_Ete3_logo.png" style="width:200px;height:100px;">
+         <img src="https://github.com/BHNtools/dockerEte/blob/master/Docker_Ete3_logo.png" style="width:200px;height:100px;">
          <br>
          </section>
         <section style="color:navy;float:left;padding-left:15px;">
