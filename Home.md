@@ -34,7 +34,7 @@
 <p style="color:navy;"> b)Run the image
 <code><pre>docker run -it bhntools/dockerete:latest ete3 -h</pre></code></p>
 <p style="color:navy;"> c)Link</p>
-<a href='https://hub.docker.com/r/bhntools/...'>https://hub.docker.com/</a>
+<a href='https://hub.docker.com/r/bhntools/dockerete/'>https://hub.docker.com/r/bhntools/dockerete/</a>
 
 <h1 id='idtitle3'> III. References</h1>
 <h2> III.1/ Documentation</h2>
